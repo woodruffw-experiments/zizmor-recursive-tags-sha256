@@ -1,0 +1,8 @@
+name: zizmor-recursive-tags-sha256
+description: zizmor-recursive-tags-sha256
+
+runs:
+  using: composite
+  steps:
+    - run: echo hello
+      shell: bash
